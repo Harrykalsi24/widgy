@@ -1,7 +1,7 @@
 {
   "title": "My Quotes Collection",
   "collection_author": "Harry",
-  "version": 2,
+  "version": 3,
   "quotes": [
     {
       "id": 1,
@@ -442,6 +442,3342 @@
     {
       "id": 110,
       "text": "If you can breathe, you have no right to give up"
+    },
+    {
+      "id": 111,
+      "text": "A bamboo that bends is stronger than the oak that resists."
+    },
+    {
+      "id": 112,
+      "text": "A big part of who I am is who I am not anymore."
+    },
+    {
+      "id": 113,
+      "text": "A bit of paper can't change your life until that piece of paper is money."
+    },
+    {
+      "id": 114,
+      "text": "A dead son is better than a failed son."
+    },
+    {
+      "id": 115,
+      "text": "A diamond is made under pressure."
+    },
+    {
+      "id": 116,
+      "text": "A flower can flow across a vast ocean, but is unable to move across bare ground."
+    },
+    {
+      "id": 117,
+      "text": "A focused idiot achieves more than a distracted genius."
+    },
+    {
+      "id": 118,
+      "text": "A fool who knows how to move a mountain will always hire a genius who only knows its weight."
+    },
+    {
+      "id": 119,
+      "text": "A goal without a plan is just a wish."
+    },
+    {
+      "id": 120,
+      "text": "A good man without strength is only hoping evil has mercy."
+    },
+    {
+      "id": 121,
+      "text": "A hardworking failure is better than a lazy genius."
+    },
+    {
+      "id": 122,
+      "text": "A hunter waiting for the perfect shot will die with a full magazine."
+    },
+    {
+      "id": 123,
+      "text": "A hunter who shouts before shooting returns home hungry."
+    },
+    {
+      "id": 124,
+      "text": "A king is just a pawn who knows when to step back."
+    },
+    {
+      "id": 125,
+      "text": "A king without a queen is still a king, but a king without power is like a slave."
+    },
+    {
+      "id": 126,
+      "text": "A lion doesn't concern himself with the opinion of sheep."
+    },
+    {
+      "id": 127,
+      "text": "A little silence, a little sky, and a mind at ease."
+    },
+    {
+      "id": 128,
+      "text": "A man becomes dangerous when he learns to live without expectations."
+    },
+    {
+      "id": 129,
+      "text": "A man chooses, a slave obeys."
+    },
+    {
+      "id": 130,
+      "text": "A man controlled by lust can never be a man blessed by God."
+    },
+    {
+      "id": 131,
+      "text": "A man has to earn money to become a member of his own family."
+    },
+    {
+      "id": 132,
+      "text": "A man may not be defeated in war, but his lust can definitely defeat him."
+    },
+    {
+      "id": 133,
+      "text": "A man receives his first flower on his funeral."
+    },
+    {
+      "id": 134,
+      "text": "A man spent his whole life sharpening his stone, but still outmatched by those who were given steel at birth."
+    },
+    {
+      "id": 135,
+      "text": "A man waiting for a perfect shot dies full of imagination."
+    },
+    {
+      "id": 136,
+      "text": "A man who can't be manipulated by lust is undefeated."
+    },
+    {
+      "id": 137,
+      "text": "A man who can't control his anger, lust and emotions will become a slave to them."
+    },
+    {
+      "id": 138,
+      "text": "A man who can't respect women isn't a real man."
+    },
+    {
+      "id": 139,
+      "text": "A man who conquered himself is greater than one who conquered a thousand men."
+    },
+    {
+      "id": 140,
+      "text": "A man who fears pain more than failure will taste both."
+    },
+    {
+      "id": 141,
+      "text": "A man who never lost is not the strongest. A man who came to fight even after being defeated is the strongest."
+    },
+    {
+      "id": 142,
+      "text": "A man who says he can and the man who says he can't are both right."
+    },
+    {
+      "id": 143,
+      "text": "A man who sleeps on the floor never falls out of bed."
+    },
+    {
+      "id": 144,
+      "text": "A man with no money and a woman with no beauty see the world without illusions."
+    },
+    {
+      "id": 145,
+      "text": "A masterpiece's worth is known only to an artist, not to normal people."
+    },
+    {
+      "id": 146,
+      "text": "A pawn can become anything as long as it keeps moving forward, but to be a king you need to be born a king."
+    },
+    {
+      "id": 147,
+      "text": "A pawn is a pawn until it takes a risk."
+    },
+    {
+      "id": 148,
+      "text": "A pawn is the weakest piece, but if it moves forward, it can become anything it wants."
+    },
+    {
+      "id": 149,
+      "text": "A pawn on a chessboard can become the most valuable piece on the board, but will never be the most important."
+    },
+    {
+      "id": 150,
+      "text": "A person chosen by God cannot be chosen by humans."
+    },
+    {
+      "id": 151,
+      "text": "A person who wins is the person who tries after losing."
+    },
+    {
+      "id": 152,
+      "text": "A person who's blind will never see your flair."
+    },
+    {
+      "id": 153,
+      "text": "A quiet man is only dangerous when he stops explaining himself."
+    },
+    {
+      "id": 154,
+      "text": "A sailboat that waits for perfect winds is never going to sail."
+    },
+    {
+      "id": 155,
+      "text": "A scar has no memory, yet it reminds you of everything."
+    },
+    {
+      "id": 156,
+      "text": "A screenshot doesn't show a broken screen. Don't believe the hype."
+    },
+    {
+      "id": 157,
+      "text": "A sword left dull too long will start to believe it was never forged for battle."
+    },
+    {
+      "id": 158,
+      "text": "A throne doesn't make a king, a crown doesn't make a ruler, and silence doesn't mean defeat."
+    },
+    {
+      "id": 159,
+      "text": "A tiger doesn't eat grass to impress a sheep."
+    },
+    {
+      "id": 160,
+      "text": "A tree cannot reach heaven if its roots don't reach hell."
+    },
+    {
+      "id": 161,
+      "text": "A winner is just a loser who didn't give up."
+    },
+    {
+      "id": 162,
+      "text": "A wolf remembers every door closed during winter."
+    },
+    {
+      "id": 163,
+      "text": "A woman before success is the guide to it, and a woman after success is the one to destroy it."
+    },
+    {
+      "id": 164,
+      "text": "A woman who corrects you in private and defends you in public is rare. Don't lose her to your ego."
+    },
+    {
+      "id": 165,
+      "text": "Act like a fool and think like a genius."
+    },
+    {
+      "id": 166,
+      "text": "All defeats are psychological until death."
+    },
+    {
+      "id": 167,
+      "text": "All I know is that I know nothing."
+    },
+    {
+      "id": 168,
+      "text": "All you have to fear is fear itself."
+    },
+    {
+      "id": 169,
+      "text": "Always be the one who stings, not the one who gets stung, even if that means you will lose them."
+    },
+    {
+      "id": 170,
+      "text": "Always choose the harder right over the easier wrong."
+    },
+    {
+      "id": 171,
+      "text": "Always is a word for memories, not people."
+    },
+    {
+      "id": 172,
+      "text": "An apology has no power to change the past, yet a single mistake can change someone."
+    },
+    {
+      "id": 173,
+      "text": "An apple fell and gravity was discovered. Millions of human bodies fell, yet no one discovered humanity."
+    },
+    {
+      "id": 174,
+      "text": "An idiot wishes for an easier way, a wise man wishes for stronger legs."
+    },
+    {
+      "id": 175,
+      "text": "An ocean hides its depth, just like a man hides his pain."
+    },
+    {
+      "id": 176,
+      "text": "An unexamined life is not worth living."
+    },
+    {
+      "id": 177,
+      "text": "And in silence, I suddenly understood the many ways a person can die and still be alive."
+    },
+    {
+      "id": 178,
+      "text": "And now that you don't have to be perfect, you can be good."
+    },
+    {
+      "id": 179,
+      "text": "And then the distance took us apart without even making us realise that we were talking for the very last time."
+    },
+    {
+      "id": 180,
+      "text": "As long as I live, I have infinite chances."
+    },
+    {
+      "id": 181,
+      "text": "Ask God to win you a marathon, He will give you shoes, not a medal."
+    },
+    {
+      "id": 182,
+      "text": "At 18 years of age your face matters, at 25 your bank balance does."
+    },
+    {
+      "id": 183,
+      "text": "Atheist enough to know that my wishes won't come true until I work for them. Religious enough to know that He won't let me lose."
+    },
+    {
+      "id": 184,
+      "text": "Attachment is a dangerous thing, never get attached to anyone or anything. You are your own companion."
+    },
+    {
+      "id": 185,
+      "text": "Attack life, it is going to kill you anyway."
+    },
+    {
+      "id": 186,
+      "text": "Avoid any situation where God is your only witness."
+    },
+    {
+      "id": 187,
+      "text": "Bandages get thrown away after they heal wounds. That's why people rub salt when you show them your wounds."
+    },
+    {
+      "id": 188,
+      "text": "Be 1% better every day. Don't look back at the haters, look forward."
+    },
+    {
+      "id": 189,
+      "text": "Be a flower, give fragrance even to the hand that crushes you."
+    },
+    {
+      "id": 190,
+      "text": "Be a glass, if they break you, cut them."
+    },
+    {
+      "id": 191,
+      "text": "Be a man, because men never lose. He will die but not accept defeat."
+    },
+    {
+      "id": 192,
+      "text": "Be caught off guard, but never be caught unprepared."
+    },
+    {
+      "id": 193,
+      "text": "Be so good they can't ignore you, be so real they can't copy you."
+    },
+    {
+      "id": 194,
+      "text": "Be the man who is betrayed by many, but defeated by none."
+    },
+    {
+      "id": 195,
+      "text": "Be the reason that impossible was just an option."
+    },
+    {
+      "id": 196,
+      "text": "Be who you needed when you were younger."
+    },
+    {
+      "id": 197,
+      "text": "Become the version of yourself that your past would be proud of, your present would admire, and your future would remember."
+    },
+    {
+      "id": 198,
+      "text": "Become useless so your enemy will never be able to use you."
+    },
+    {
+      "id": 199,
+      "text": "Before cutting something, sharpen the knife."
+    },
+    {
+      "id": 200,
+      "text": "Being the strongest isn't easy, as it comes with a cost."
+    },
+    {
+      "id": 201,
+      "text": "Betrayal never comes from an enemy."
+    },
+    {
+      "id": 202,
+      "text": "Big dreams need big sacrifices, even heaven demands death."
+    },
+    {
+      "id": 203,
+      "text": "Birds born in a cage think flying is an illness."
+    },
+    {
+      "id": 204,
+      "text": "Boys are supposed to ruin your lipstick, not your mascara."
+    },
+    {
+      "id": 205,
+      "text": "Brain should not control you, you should control the brain."
+    },
+    {
+      "id": 206,
+      "text": "Butterflies look beautiful, but we don't know which one is venomous."
+    },
+    {
+      "id": 207,
+      "text": "Champions fall, but the ground is not the place of a champion."
+    },
+    {
+      "id": 208,
+      "text": "Chaos is order we can't understand yet."
+    },
+    {
+      "id": 209,
+      "text": "Chess doesn't end when the queen is captured. It ends when the king falls."
+    },
+    {
+      "id": 210,
+      "text": "Children who have never known peace have different values than children who have never known war."
+    },
+    {
+      "id": 211,
+      "text": "Choose what you want to be: hero or villain of the story."
+    },
+    {
+      "id": 212,
+      "text": "Close the window that hurts you, no matter how beautiful the view is."
+    },
+    {
+      "id": 213,
+      "text": "Comfort kills your dreams."
+    },
+    {
+      "id": 214,
+      "text": "Comparison limits your potential and blinds you to your own capabilities."
+    },
+    {
+      "id": 215,
+      "text": "Concentrate on your goals, not on your phones."
+    },
+    {
+      "id": 216,
+      "text": "Courage isn't the absence of fear, it is the intimacy with fear."
+    },
+    {
+      "id": 217,
+      "text": "Criticising overthinkers is not okay. If they didn't exist, detectives wouldn't have existed."
+    },
+    {
+      "id": 218,
+      "text": "Curiosity killed the cat, but a cat has nine lives."
+    },
+    {
+      "id": 219,
+      "text": "Day by day, what you choose, what you think, what you do is who you become."
+    },
+    {
+      "id": 220,
+      "text": "Day one is better than one day."
+    },
+    {
+      "id": 221,
+      "text": "Days can be hard, but remember you are harder."
+    },
+    {
+      "id": 222,
+      "text": "Dead people receive more flowers than living ones because regret is stronger than gratitude."
+    },
+    {
+      "id": 223,
+      "text": "Death can have me when it earns me."
+    },
+    {
+      "id": 224,
+      "text": "Death is better than failure."
+    },
+    {
+      "id": 225,
+      "text": "Death is coming closer every second."
+    },
+    {
+      "id": 226,
+      "text": "Death is never meant to be cruel, living is."
+    },
+    {
+      "id": 227,
+      "text": "Death is the solution to all problems. No man, no problems."
+    },
+    {
+      "id": 228,
+      "text": "Deceit never comes from enemies, it always comes from someone you know."
+    },
+    {
+      "id": 229,
+      "text": "Defeat is only a rumour until you breathe."
+    },
+    {
+      "id": 230,
+      "text": "Depth is often found where attention rarely goes."
+    },
+    {
+      "id": 231,
+      "text": "Die rich, or die trying."
+    },
+    {
+      "id": 232,
+      "text": "Die with respect, don't let your respect die."
+    },
+    {
+      "id": 233,
+      "text": "Discipline is doing what you hate, as if you love it most."
+    },
+    {
+      "id": 234,
+      "text": "Discipline might feel hard now, but regret will feel harder forever."
+    },
+    {
+      "id": 235,
+      "text": "Discipline usually ends with E, but for those driven by growth, gains and goals, it ends with G."
+    },
+    {
+      "id": 236,
+      "text": "Do everything in the world except love, because love in today's world is exceptional."
+    },
+    {
+      "id": 237,
+      "text": "Do everything with belief, because if you don't believe in yourself, who will?"
+    },
+    {
+      "id": 238,
+      "text": "Do it or live your life regretting it."
+    },
+    {
+      "id": 239,
+      "text": "Do not wait to strike till the iron is hot, but make it hot by striking."
+    },
+    {
+      "id": 240,
+      "text": "Do or die, but never say why. Let yourself fly."
+    },
+    {
+      "id": 241,
+      "text": "Don't accept a private apology for being insulted in public."
+    },
+    {
+      "id": 242,
+      "text": "Don't be a part of others' story, create your own."
+    },
+    {
+      "id": 243,
+      "text": "Don't be a pond because people can't swim. If you're an ocean, be an ocean."
+    },
+    {
+      "id": 244,
+      "text": "Don't be afraid of failure, be afraid of never trying."
+    },
+    {
+      "id": 245,
+      "text": "Don't be the person who is loved by everyone, be the man who is feared by everyone."
+    },
+    {
+      "id": 246,
+      "text": "Don't become a bandage for someone's pain, because bandages are thrown away after the pain has healed."
+    },
+    {
+      "id": 247,
+      "text": "Don't break hearts, break the ego of those who think they are better than you."
+    },
+    {
+      "id": 248,
+      "text": "Don't burn like the sun, burn the sun."
+    },
+    {
+      "id": 249,
+      "text": "Don't call it a downfall when the foundation was built on your own deception."
+    },
+    {
+      "id": 250,
+      "text": "Don't chase a butterfly, it sits in every flower."
+    },
+    {
+      "id": 251,
+      "text": "Don't chase the crown, become the person the crown chases."
+    },
+    {
+      "id": 252,
+      "text": "Don't climb to see the world, climb so the world can see you."
+    },
+    {
+      "id": 253,
+      "text": "Don't eat with people you wouldn't starve with."
+    },
+    {
+      "id": 254,
+      "text": "Don't fear until your death comes."
+    },
+    {
+      "id": 255,
+      "text": "Don't follow a butterfly, build a garden. A butterfly would come to you, and if it doesn't, you'll still have a garden."
+    },
+    {
+      "id": 256,
+      "text": "Don't get up early to watch the sun rise, wake up early so the sun can watch you rise."
+    },
+    {
+      "id": 257,
+      "text": "Don't go back to your ex, because reading the same book twice doesn't change the ending."
+    },
+    {
+      "id": 258,
+      "text": "Don't hate the exam, praise those who pass."
+    },
+    {
+      "id": 259,
+      "text": "Don't let anyone who's not in your shoes tell you how to tie your laces."
+    },
+    {
+      "id": 260,
+      "text": "Don't love too much, don't expect too much, don't trust too much, because one day that too much is going to hurt you so much."
+    },
+    {
+      "id": 261,
+      "text": "Don't make someone a priority when you are building your identity."
+    },
+    {
+      "id": 262,
+      "text": "Don't overthink, just think over it."
+    },
+    {
+      "id": 263,
+      "text": "Don't pray for an easy life, pray for the power to handle a difficult one easily."
+    },
+    {
+      "id": 264,
+      "text": "Don't stop when you're tired, stop when you're done."
+    },
+    {
+      "id": 265,
+      "text": "Don't talk to people who've only swam in a pond, while you're in an ocean."
+    },
+    {
+      "id": 266,
+      "text": "Don't think about the past, be in the present, build your future."
+    },
+    {
+      "id": 267,
+      "text": "Don't trust anyone, because salt and sugar look the same."
+    },
+    {
+      "id": 268,
+      "text": "Don't trust anyone, even your shadow leaves you in the dark."
+    },
+    {
+      "id": 269,
+      "text": "Don't trust the stats, they disappear when the sun rises."
+    },
+    {
+      "id": 270,
+      "text": "Don't wait for a perfect moment, just take a moment and make it perfect."
+    },
+    {
+      "id": 271,
+      "text": "Dream big. God can fund it."
+    },
+    {
+      "id": 272,
+      "text": "Dreams aren't those which you see sleeping, dreams are the ones which don't let you sleep."
+    },
+    {
+      "id": 273,
+      "text": "Dreams come true if you dreamt it truly."
+    },
+    {
+      "id": 274,
+      "text": "Earn like you never had, spend like you never lost."
+    },
+    {
+      "id": 275,
+      "text": "Earn money not for yourself but for your family."
+    },
+    {
+      "id": 276,
+      "text": "Earth without art is just eh."
+    },
+    {
+      "id": 277,
+      "text": "Education is the key to success. If you didn't have the key, break the door."
+    },
+    {
+      "id": 278,
+      "text": "Ego is loud, power is silence."
+    },
+    {
+      "id": 279,
+      "text": "Either increase your sacrifice or reduce desire."
+    },
+    {
+      "id": 280,
+      "text": "Either leave your dreams or leave your sleep."
+    },
+    {
+      "id": 281,
+      "text": "Emotions are unique: the peak of happiness is crying, the peak of sadness is laughing, and the peak of anger is silence."
+    },
+    {
+      "id": 282,
+      "text": "Endure - Observe - Adapt - Evolve - Repeat."
+    },
+    {
+      "id": 283,
+      "text": "Enemies are many but equals are none."
+    },
+    {
+      "id": 284,
+      "text": "Enemies never betray you, it's always the ones who ate at your table."
+    },
+    {
+      "id": 285,
+      "text": "Enjoy pain until hell feels like heaven."
+    },
+    {
+      "id": 286,
+      "text": "Escaped from the snakes and shadows and trapped in my own shadow."
+    },
+    {
+      "id": 287,
+      "text": "Even a broken clock has the chance to be right twice a day."
+    },
+    {
+      "id": 288,
+      "text": "Even a fallen coin has a value if it's made of gold."
+    },
+    {
+      "id": 289,
+      "text": "Even at my lowest, I refused to beg."
+    },
+    {
+      "id": 290,
+      "text": "Even cold water feels warm when the hands are freezing."
+    },
+    {
+      "id": 291,
+      "text": "Even fate bows to the relentless efforts of a lazy genius."
+    },
+    {
+      "id": 292,
+      "text": "Even if the sky falls down, I will not kneel."
+    },
+    {
+      "id": 293,
+      "text": "Even if you lost everything, you still have you."
+    },
+    {
+      "id": 294,
+      "text": "Even the most beautiful rose has a thorn."
+    },
+    {
+      "id": 295,
+      "text": "Even the poison feels like sugar when it is served by the person we love."
+    },
+    {
+      "id": 296,
+      "text": "Even the sky changes itself every day, so don't expect people to remain the same forever."
+    },
+    {
+      "id": 297,
+      "text": "Even the weakest ones can become better, stronger."
+    },
+    {
+      "id": 298,
+      "text": "Even your shadow leaves you in the dark."
+    },
+    {
+      "id": 299,
+      "text": "Ever tried, ever failed, try again, fail again, fail better, the world is yours."
+    },
+    {
+      "id": 300,
+      "text": "Every excuse that you give is a brick you are giving to build your own prison."
+    },
+    {
+      "id": 301,
+      "text": "Every shadow was once a reflection of pure light."
+    },
+    {
+      "id": 302,
+      "text": "Every winner once was a loser who tried once more."
+    },
+    {
+      "id": 303,
+      "text": "Everybody is a hero, but it depends on who tells the story."
+    },
+    {
+      "id": 304,
+      "text": "Everyone fantasises about the stars, but everyone forgets that the dark is what makes them visible."
+    },
+    {
+      "id": 305,
+      "text": "Everyone gets time, but only a few know how to turn it into an identity."
+    },
+    {
+      "id": 306,
+      "text": "Everyone has a plan 'til they get punched in the mouth."
+    },
+    {
+      "id": 307,
+      "text": "Everyone has two lives, the second life starts when you realise you had only one."
+    },
+    {
+      "id": 308,
+      "text": "Everyone is a slave to something."
+    },
+    {
+      "id": 309,
+      "text": "Everyone likes rain, but they open an umbrella to be protected."
+    },
+    {
+      "id": 310,
+      "text": "Everyone said my mind is brilliant, they don't know it's my biggest curse."
+    },
+    {
+      "id": 311,
+      "text": "Everyone wants to be a beast until it's time to do what real beasts do."
+    },
+    {
+      "id": 312,
+      "text": "Everyone wants to be a diamond, but few can withstand the pressure."
+    },
+    {
+      "id": 313,
+      "text": "Everyone wants to be perfect, but not everyone wants to stay on the way of perfection."
+    },
+    {
+      "id": 314,
+      "text": "Everyone wants to go to heaven, but nobody wants to die."
+    },
+    {
+      "id": 315,
+      "text": "Everyone wants to see you win, until you actually start winning."
+    },
+    {
+      "id": 316,
+      "text": "Everyone wants what you've got, no one is jealous of what you had to do to get it."
+    },
+    {
+      "id": 317,
+      "text": "Everything cannot be resolved by kindness, that's why angels carry swords, not flowers."
+    },
+    {
+      "id": 318,
+      "text": "Everything costs sacrifice. If you can't sacrifice for what you want, then you've already sacrificed what you wanted."
+    },
+    {
+      "id": 319,
+      "text": "Everything has a price, even heaven demands death."
+    },
+    {
+      "id": 320,
+      "text": "Everything is temporary — emotion, desire, people, wealth, beauty — but one thing is permanent: our soul."
+    },
+    {
+      "id": 321,
+      "text": "Everything you see is a perspective, not the reality, and everything you hear is an opinion, not the truth."
+    },
+    {
+      "id": 322,
+      "text": "Everything you've ever wanted is on the other side of fear."
+    },
+    {
+      "id": 323,
+      "text": "Face the failure until failure fails to fail you."
+    },
+    {
+      "id": 324,
+      "text": "Failure isn't the opposite of success, it's a part of success."
+    },
+    {
+      "id": 325,
+      "text": "Fate may write the story, but it never holds the pen of a man who knows his worth."
+    },
+    {
+      "id": 326,
+      "text": "Fear has two meanings: fear means forget everything and run; fear means face everything and rise."
+    },
+    {
+      "id": 327,
+      "text": "Fear is natural. Letting it control you is a choice."
+    },
+    {
+      "id": 328,
+      "text": "Fear is temporary, regret is forever."
+    },
+    {
+      "id": 329,
+      "text": "Fear only has an effect when you react to it."
+    },
+    {
+      "id": 330,
+      "text": "Flowers don't compare themselves to other flowers, they just bloom."
+    },
+    {
+      "id": 331,
+      "text": "Focus on improving, not proving."
+    },
+    {
+      "id": 332,
+      "text": "Fool me once, shame on you. Fool me twice, shame on me."
+    },
+    {
+      "id": 333,
+      "text": "Fools who don't respect the past are likely to repeat it."
+    },
+    {
+      "id": 334,
+      "text": "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life."
+    },
+    {
+      "id": 335,
+      "text": "Forget everything but remember the disrespect."
+    },
+    {
+      "id": 336,
+      "text": "Forgive her like nothing happened. Forget her like she never existed."
+    },
+    {
+      "id": 337,
+      "text": "Girls are with you at your peak, girls just move on when you are weak."
+    },
+    {
+      "id": 338,
+      "text": "Girls get flowers when they cry, boys get flowers when they die."
+    },
+    {
+      "id": 339,
+      "text": "Giving up is not in the blood."
+    },
+    {
+      "id": 340,
+      "text": "Glass is hard to make but easy to break, so is trust."
+    },
+    {
+      "id": 341,
+      "text": "Go big or go home."
+    },
+    {
+      "id": 342,
+      "text": "Go forward but never forget where you came from."
+    },
+    {
+      "id": 343,
+      "text": "God gives his hungriest soldiers their tastiest battles."
+    },
+    {
+      "id": 344,
+      "text": "God won't hand you the medal; He'll give you the shoes and let you earn it."
+    },
+    {
+      "id": 345,
+      "text": "Good from far, but far from good."
+    },
+    {
+      "id": 346,
+      "text": "Good roads never make a good driver. Clear skies never make a good pilot, and a problem-free life never makes a good man."
+    },
+    {
+      "id": 347,
+      "text": "Great achievements require great sacrifice; even heaven requires death."
+    },
+    {
+      "id": 348,
+      "text": "Great power comes with great responsibility."
+    },
+    {
+      "id": 349,
+      "text": "Grind the present for a better future."
+    },
+    {
+      "id": 350,
+      "text": "Grow like a tree, and butterflies will come automatically."
+    },
+    {
+      "id": 351,
+      "text": "Hard times create strong men, strong men create good times, good times create weak men, weak men create hard times."
+    },
+    {
+      "id": 352,
+      "text": "Hard work beats talent when talent doesn't work hard."
+    },
+    {
+      "id": 353,
+      "text": "He spent his whole life on his knees, yet he died standing on his feet."
+    },
+    {
+      "id": 354,
+      "text": "He survived many snakes, but at last a butterfly killed him."
+    },
+    {
+      "id": 355,
+      "text": "He that gazes at the sky will starve on the ground."
+    },
+    {
+      "id": 356,
+      "text": "He who has a why to live can bear almost any how."
+    },
+    {
+      "id": 357,
+      "text": "Health is wealth."
+    },
+    {
+      "id": 358,
+      "text": "Heart has no bones, but it gets broken the most."
+    },
+    {
+      "id": 359,
+      "text": "Hell is empty and all the devils are here."
+    },
+    {
+      "id": 360,
+      "text": "Help and love are not a business, so don't expect anything in return."
+    },
+    {
+      "id": 361,
+      "text": "Hit hard when it's your turn to be the hammer because nobody had mercy for you when you were the nail."
+    },
+    {
+      "id": 362,
+      "text": "Holding onto anger is like grasping a hot coal with the intent of throwing it at someone else; you are the one who gets burnt."
+    },
+    {
+      "id": 363,
+      "text": "Honesty is the best policy."
+    },
+    {
+      "id": 364,
+      "text": "How can you be the man of her dreams when you're not even the man of your own?"
+    },
+    {
+      "id": 365,
+      "text": "Human invented mirrors but they use filters because reality is too honest."
+    },
+    {
+      "id": 366,
+      "text": "Humans are capable of extraordinary goodness and extraordinary stupidity, sometimes within the same person, on the same day."
+    },
+    {
+      "id": 367,
+      "text": "Hurting someone is as easy as throwing a stone in an ocean, but you don't know how deep the stone goes."
+    },
+    {
+      "id": 368,
+      "text": "I am a cage in search of a bird."
+    },
+    {
+      "id": 369,
+      "text": "I am a man and it's enough."
+    },
+    {
+      "id": 370,
+      "text": "I am born to rule, not to obey."
+    },
+    {
+      "id": 371,
+      "text": "I am built for greatness because I am created by the greatest."
+    },
+    {
+      "id": 372,
+      "text": "I am my own army."
+    },
+    {
+      "id": 373,
+      "text": "I am never afraid of a group of lions led by a sheep, but I am afraid of a group of sheep led by a lion."
+    },
+    {
+      "id": 374,
+      "text": "I am not talented, I am just a loser who loves trying."
+    },
+    {
+      "id": 375,
+      "text": "I am not the one I was, but I want to be the one I have never been."
+    },
+    {
+      "id": 376,
+      "text": "I am the master of my fate, not the prisoner of my fear."
+    },
+    {
+      "id": 377,
+      "text": "I came empty-handed, everything I have is already a win, and as long as I stand, I can rebuild everything!"
+    },
+    {
+      "id": 378,
+      "text": "I came, I saw, I conquered."
+    },
+    {
+      "id": 379,
+      "text": "I can't see my shadow when I walk into the light, but my shadow is all I see when I walk away from it."
+    },
+    {
+      "id": 380,
+      "text": "I chose drugs when all I needed was a hug."
+    },
+    {
+      "id": 381,
+      "text": "I could be the most beautiful shade of blue, but your favorite color is green."
+    },
+    {
+      "id": 382,
+      "text": "I don't fear being forgotten, I fear living a life that never truly felt like mine."
+    },
+    {
+      "id": 383,
+      "text": "I don't need an audience to prove what I can carry. The weight knows my name even when the room is empty."
+    },
+    {
+      "id": 384,
+      "text": "I don't trust words, I trust efforts. People can tell you anything, but efforts tell you everything."
+    },
+    {
+      "id": 385,
+      "text": "I have gambled my life, like a knight gambled his head."
+    },
+    {
+      "id": 386,
+      "text": "I have made peace with things I once couldn't even understand."
+    },
+    {
+      "id": 387,
+      "text": "I have measured out my life with coffee spoons."
+    },
+    {
+      "id": 388,
+      "text": "I have nothing left to prove, nothing left to lose, and no reason left to pretend."
+    },
+    {
+      "id": 389,
+      "text": "I knew darkness can kill but I never expected it from my shadow."
+    },
+    {
+      "id": 390,
+      "text": "I loved you so much, that even when you hurt me, I tried to understand you."
+    },
+    {
+      "id": 391,
+      "text": "I make mistakes, but I always come back."
+    },
+    {
+      "id": 392,
+      "text": "I mastered the art of silence because my absence speaks louder than my presence."
+    },
+    {
+      "id": 393,
+      "text": "I only fear God, and everyone else bleeds like me."
+    },
+    {
+      "id": 394,
+      "text": "I said I would take a bullet for you. I didn't expect the bullet to come from you."
+    },
+    {
+      "id": 395,
+      "text": "I spent my whole life building a ladder to reach the stars, just to realise that someone was born with wings."
+    },
+    {
+      "id": 396,
+      "text": "I stopped explaining myself when I realized people only understand from their level of perception."
+    },
+    {
+      "id": 397,
+      "text": "I survived all the snakes, but a butterfly killed me."
+    },
+    {
+      "id": 398,
+      "text": "I think of doing a lot of things, so I do nothing."
+    },
+    {
+      "id": 399,
+      "text": "I was bleeding, and they yelled at me for staining the floor."
+    },
+    {
+      "id": 400,
+      "text": "I was born alone and I will die alone, so why am I complaining about living alone?"
+    },
+    {
+      "id": 401,
+      "text": "I was born crying with others smiling, I'll die smiling with others crying."
+    },
+    {
+      "id": 402,
+      "text": "I was born to lead, not to obey."
+    },
+    {
+      "id": 403,
+      "text": "I was drowning but still they criticized how I swam."
+    },
+    {
+      "id": 404,
+      "text": "I was in my mother's womb for nine months without anyone, so you literally think leaving me would do a thing."
+    },
+    {
+      "id": 405,
+      "text": "I was never born to fit in; I was born to leave a legacy."
+    },
+    {
+      "id": 406,
+      "text": "I was never the villain, it was the story they chose to tell."
+    },
+    {
+      "id": 407,
+      "text": "I was ready to fight all monsters until I saw my face in them."
+    },
+    {
+      "id": 408,
+      "text": "I will fight for you but I will not compete for you."
+    },
+    {
+      "id": 409,
+      "text": "I will love you for the rest of my life and you will not be here for any of it."
+    },
+    {
+      "id": 410,
+      "text": "I would rather die a life I would enjoy rather than live fearfully."
+    },
+    {
+      "id": 411,
+      "text": "I would rather face a worse truth than live in an illusion made by my mind or someone else."
+    },
+    {
+      "id": 412,
+      "text": "I would rather stand alone with my principles than stand in a crowd without them."
+    },
+    {
+      "id": 413,
+      "text": "I'm burning while you complain to me about the smell of ash."
+    },
+    {
+      "id": 414,
+      "text": "I'm learning to stop asking people to prove they care, and start believing that I am worthy of care without having to test them."
+    },
+    {
+      "id": 415,
+      "text": "I'm not afraid of the storm anymore. I've learned that even when everything falls apart, I can still be the one who puts myself back together."
+    },
+    {
+      "id": 416,
+      "text": "I'm only done when I'm dead."
+    },
+    {
+      "id": 417,
+      "text": "Icarus laughed as he fell, for he knew to fall means to once have soared."
+    },
+    {
+      "id": 418,
+      "text": "If a dog stops barking, it's fed by someone else."
+    },
+    {
+      "id": 419,
+      "text": "If a person knows when to talk and when to keep quiet, literally no one can stop them from being successful."
+    },
+    {
+      "id": 420,
+      "text": "If a tree reaches heaven, its roots reach hell first."
+    },
+    {
+      "id": 421,
+      "text": "If all the chairs are taken, maybe it's time to take the stage."
+    },
+    {
+      "id": 422,
+      "text": "If all the competitors breathe oxygen, it's a fair game."
+    },
+    {
+      "id": 423,
+      "text": "If apologies were accepted, prisons would never have been built."
+    },
+    {
+      "id": 424,
+      "text": "If apology fixed everything, prisons would be empty."
+    },
+    {
+      "id": 425,
+      "text": "If beauty had a voice, it probably sounds like yours."
+    },
+    {
+      "id": 426,
+      "text": "If betrayal were forgivable, the devil would be sitting next to God."
+    },
+    {
+      "id": 427,
+      "text": "If death strikes before I prove my blood, I swear I'll kill Death."
+    },
+    {
+      "id": 428,
+      "text": "If everyone has done it, why can't you? And if no one has done it, why can't you be the first one?"
+    },
+    {
+      "id": 429,
+      "text": "If everything you offered isn't enough, offer your absence. Salt isn't on the menu, but when it is missing, you feel it."
+    },
+    {
+      "id": 430,
+      "text": "If fish and water have the best loyalty bond, then why is water used to cook fish?"
+    },
+    {
+      "id": 431,
+      "text": "If God gives you that dream, He is not looking at your bank account, He is checking your faith."
+    },
+    {
+      "id": 432,
+      "text": "If God heals you, why go to the hospital? If a doctor heals you, why thank God?"
+    },
+    {
+      "id": 433,
+      "text": "If humans were trustworthy, then we wouldn't have two angels beside us."
+    },
+    {
+      "id": 434,
+      "text": "If I am living, I'll conquer."
+    },
+    {
+      "id": 435,
+      "text": "If I can love you loudly, my hate for you will be loud too."
+    },
+    {
+      "id": 436,
+      "text": "If I could have done it all again, I would have loved you better but I could not have loved you more."
+    },
+    {
+      "id": 437,
+      "text": "If I ever lose, I will take a break, fix my crown and conquer it once again because it's not with me, it's within me."
+    },
+    {
+      "id": 438,
+      "text": "If I had a choice between the world or my family, I would choose family even if I become a villain."
+    },
+    {
+      "id": 439,
+      "text": "If I loved you like no other, would you love me the same?"
+    },
+    {
+      "id": 440,
+      "text": "If I play, I play to win."
+    },
+    {
+      "id": 441,
+      "text": "If it ain't pure, then it ain't gonna cure."
+    },
+    {
+      "id": 442,
+      "text": "If it breaks your heart but opens your eyes, take it as a win."
+    },
+    {
+      "id": 443,
+      "text": "If it was easy, everyone could do it."
+    },
+    {
+      "id": 444,
+      "text": "If it's not possible to win, do it until it's impossible to lose."
+    },
+    {
+      "id": 445,
+      "text": "If it's your turn to become the hammer, hit hard. Because when you were the nail, no one had mercy on you."
+    },
+    {
+      "id": 446,
+      "text": "If life ever makes you a villain, make sure the hero never wins."
+    },
+    {
+      "id": 447,
+      "text": "If life gives you only two choices, then create a third on your own."
+    },
+    {
+      "id": 448,
+      "text": "If loving someone had a price, it would be not to love someone again."
+    },
+    {
+      "id": 449,
+      "text": "If someone else can do it, I believe I can also do it. And if nobody has ever done it, then I can be the first to do so."
+    },
+    {
+      "id": 450,
+      "text": "If someone hates you, make them hate you more."
+    },
+    {
+      "id": 451,
+      "text": "If the alive can't see, and the dead can't tell, who invented heaven and hell?"
+    },
+    {
+      "id": 452,
+      "text": "If the enemies can predict your next move, don't move."
+    },
+    {
+      "id": 453,
+      "text": "If the person in front breathes oxygen, then it's a fair match."
+    },
+    {
+      "id": 454,
+      "text": "If the stars won't align, I'll rewrite the sky."
+    },
+    {
+      "id": 455,
+      "text": "If there is a problem, it has a solution, but if it doesn't have any solution, it is a reality that can't be changed."
+    },
+    {
+      "id": 456,
+      "text": "If there is a way, I will find it. If there is not, I will make it."
+    },
+    {
+      "id": 457,
+      "text": "If there's nothing to lose, then you must lose yourself."
+    },
+    {
+      "id": 458,
+      "text": "If they are making your life hell, show them the scariest form of devil."
+    },
+    {
+      "id": 459,
+      "text": "If they didn't find any mistake in your present, then they'll bring your past on the table."
+    },
+    {
+      "id": 460,
+      "text": "If they fear your voice, you are speaking the truth."
+    },
+    {
+      "id": 461,
+      "text": "If they hate you, it means you're better than them."
+    },
+    {
+      "id": 462,
+      "text": "If you are about to quit, remember why you started it."
+    },
+    {
+      "id": 463,
+      "text": "If you are afraid, do not do it, but if you do it, do not be afraid."
+    },
+    {
+      "id": 464,
+      "text": "If you are an ocean, be an ocean. Don't be a pond just because people can't swim."
+    },
+    {
+      "id": 465,
+      "text": "If you are born poor, it's not your fault. But if you die poor, it's your fault."
+    },
+    {
+      "id": 466,
+      "text": "If you are on the wrong train, get off quickly, because the longer you continue, the more expensive the trip will be."
+    },
+    {
+      "id": 467,
+      "text": "If you are so sure, then burn the ships."
+    },
+    {
+      "id": 468,
+      "text": "If you are useless, no one will use you."
+    },
+    {
+      "id": 469,
+      "text": "If you ask God for flowers, it will give you rain."
+    },
+    {
+      "id": 470,
+      "text": "If you can't accept defeat, you're not ready for victory. Winning is earned by those who have the courage to lose, learn, and rise again."
+    },
+    {
+      "id": 471,
+      "text": "If you can't be the best, then beat the best."
+    },
+    {
+      "id": 472,
+      "text": "If you can't maintain discipline, you are not weak, you are too soft to maintain it."
+    },
+    {
+      "id": 473,
+      "text": "If you can't say that you lose, you are the biggest loser of all."
+    },
+    {
+      "id": 474,
+      "text": "If you cannot change people around you, change people around you."
+    },
+    {
+      "id": 475,
+      "text": "If you don't come from a rich family, make sure a rich family comes from you."
+    },
+    {
+      "id": 476,
+      "text": "If you don't give up, it doesn't mean you will win."
+    },
+    {
+      "id": 477,
+      "text": "If you don't have money to invest, then invest your time until you have money to invest."
+    },
+    {
+      "id": 478,
+      "text": "If you don't shoot, you'll miss."
+    },
+    {
+      "id": 479,
+      "text": "If you don't try once, you'll never know what to do."
+    },
+    {
+      "id": 480,
+      "text": "If you ever fell down, just rise with your own will to the top."
+    },
+    {
+      "id": 481,
+      "text": "If you feel pain, you are alive. If you feel others' pain, you are human."
+    },
+    {
+      "id": 482,
+      "text": "If you find yourself in a hole, the first thing to do is stop digging."
+    },
+    {
+      "id": 483,
+      "text": "If you get stuck at the bottom of the ocean, make sure to get the pearl."
+    },
+    {
+      "id": 484,
+      "text": "If you kick me when I'm down, you better pray I don't get back up."
+    },
+    {
+      "id": 485,
+      "text": "If you lose everything, then you have yourself left. Just take a break and restart."
+    },
+    {
+      "id": 486,
+      "text": "If you never taste a bad apple, you will never appreciate the good one."
+    },
+    {
+      "id": 487,
+      "text": "If you never tasted defeat before, you'll never taste true victory."
+    },
+    {
+      "id": 488,
+      "text": "If you never tried, you never understand the feelings of failure and success."
+    },
+    {
+      "id": 489,
+      "text": "If you quit now, they were right about you."
+    },
+    {
+      "id": 490,
+      "text": "If you start a skill, you have to finish it in the most perfect way."
+    },
+    {
+      "id": 491,
+      "text": "If you thought that a person will actually stay forever, it just means that for a certain time, that person was an important part of your life."
+    },
+    {
+      "id": 492,
+      "text": "If you want a butterfly, create a garden full of flowers to attract the butterfly, but if she doesn't come, you'll still have a beautiful garden."
+    },
+    {
+      "id": 493,
+      "text": "If you want a diamond, you have to search for it through the coal."
+    },
+    {
+      "id": 494,
+      "text": "If you want to be gold, you first have to burn."
+    },
+    {
+      "id": 495,
+      "text": "If you want to buy something without looking at the price tag, you have to work without looking at the clock."
+    },
+    {
+      "id": 496,
+      "text": "If you want to fly, give up all of the things that weigh you down."
+    },
+    {
+      "id": 497,
+      "text": "If you want to kill the serpent, aim for its head."
+    },
+    {
+      "id": 498,
+      "text": "If you want to see the light in the dark, instead of waiting for the sun, better burn yourself."
+    },
+    {
+      "id": 499,
+      "text": "If you want to shine like the sun, first burn like the sun."
+    },
+    {
+      "id": 500,
+      "text": "If you want to succeed, put yourself in a position where quitting is not an option. Either you win or you die trying."
+    },
+    {
+      "id": 501,
+      "text": "If you want to taste death, then love someone who doesn't love you back."
+    },
+    {
+      "id": 502,
+      "text": "If you wish to be loved, then start with yourself."
+    },
+    {
+      "id": 503,
+      "text": "If you won't sacrifice for what you want, what you want becomes the sacrifice."
+    },
+    {
+      "id": 504,
+      "text": "If you're born black, it's not your fault, if you die black, it is."
+    },
+    {
+      "id": 505,
+      "text": "If your boundaries make you a villain, hold that label with dignity."
+    },
+    {
+      "id": 506,
+      "text": "If your dad has one woman, then why do you have many."
+    },
+    {
+      "id": 507,
+      "text": "If your dreams are not big enough to scare you, you're not dreaming."
+    },
+    {
+      "id": 508,
+      "text": "If your path requires you to walk through hell, walk like you own hell."
+    },
+    {
+      "id": 509,
+      "text": "If your words can't make someone change, then maybe they're not ready to change."
+    },
+    {
+      "id": 510,
+      "text": "Impossible is only found in the dictionary of fools."
+    },
+    {
+      "id": 511,
+      "text": "In chess, the pawn moves one square forward each turn, only forward. By the end, it's a queen."
+    },
+    {
+      "id": 512,
+      "text": "In my dream, you were mine. But in reality, you were my dream."
+    },
+    {
+      "id": 513,
+      "text": "In the end, everything is going to be okay. If not, then that's not the end."
+    },
+    {
+      "id": 514,
+      "text": "In this world of sinners, crime is getting caught."
+    },
+    {
+      "id": 515,
+      "text": "Iron sharpens iron."
+    },
+    {
+      "id": 516,
+      "text": "It doesn't matter who we are, what matters is our plan. Nobody cared who I was till I put on the mask."
+    },
+    {
+      "id": 517,
+      "text": "It hurts loving someone whose heart beats for someone else."
+    },
+    {
+      "id": 518,
+      "text": "It is better to be feared than loved, if you cannot be both."
+    },
+    {
+      "id": 519,
+      "text": "It is better to die on your feet than to live on your knees."
+    },
+    {
+      "id": 520,
+      "text": "It is good to know you always have the choice to change."
+    },
+    {
+      "id": 521,
+      "text": "It is not over until I win."
+    },
+    {
+      "id": 522,
+      "text": "It is possible to live without a religion, but it is impossible to live without a set of moral values."
+    },
+    {
+      "id": 523,
+      "text": "It's not as big as it is in your head."
+    },
+    {
+      "id": 524,
+      "text": "It's not over until you've died."
+    },
+    {
+      "id": 525,
+      "text": "Jack of all trades, master of none, but still better than master of one."
+    },
+    {
+      "id": 526,
+      "text": "Just show a man his father crying, and he will conquer the whole world."
+    },
+    {
+      "id": 527,
+      "text": "Keep going until you are your own opponent."
+    },
+    {
+      "id": 528,
+      "text": "Keep studying until you see the paper and laugh."
+    },
+    {
+      "id": 529,
+      "text": "Keep your face always toward the sunshine, and shadows will fall behind you."
+    },
+    {
+      "id": 530,
+      "text": "Kill the boy and let the man be born."
+    },
+    {
+      "id": 531,
+      "text": "Kill the monster before he tells you the story, because if he tells the story, you will start loving him."
+    },
+    {
+      "id": 532,
+      "text": "Kill them with your success, bury them with your smile."
+    },
+    {
+      "id": 533,
+      "text": "Kill your emotions before the emotions kill you."
+    },
+    {
+      "id": 534,
+      "text": "Kindness is a choice, not a weakness."
+    },
+    {
+      "id": 535,
+      "text": "Lack of personal purpose leads to romantic obsession."
+    },
+    {
+      "id": 536,
+      "text": "Learn to leave the table when respect is no longer served."
+    },
+    {
+      "id": 537,
+      "text": "Let fate do what it will. I was not born to be remembered by the world, but to leave it unable to forget me."
+    },
+    {
+      "id": 538,
+      "text": "Let it hurt until it doesn't."
+    },
+    {
+      "id": 539,
+      "text": "Let me fall if I must, the person I'm becoming will catch me."
+    },
+    {
+      "id": 540,
+      "text": "Life gets better when you let people lose you, instead of begging them to choose you."
+    },
+    {
+      "id": 541,
+      "text": "Life is all about consequences; in the end, results matter."
+    },
+    {
+      "id": 542,
+      "text": "Life is like a bike, you would have never learnt if someone you love never let you go."
+    },
+    {
+      "id": 543,
+      "text": "Life is like riding a bicycle. To keep your balance, you must keep moving."
+    },
+    {
+      "id": 544,
+      "text": "Life isn't about avoiding the thunderstorms, it's about learning how to dance in the rain."
+    },
+    {
+      "id": 545,
+      "text": "Life isn't about finding yourself, but creating yourself."
+    },
+    {
+      "id": 546,
+      "text": "Like a boiling hot kettle, you have to face the pain before you rise."
+    },
+    {
+      "id": 547,
+      "text": "Live like you're dead already."
+    },
+    {
+      "id": 548,
+      "text": "Lose hope, motivation, but not obsession."
+    },
+    {
+      "id": 549,
+      "text": "Losing is not failure, it is simply your chance to improve."
+    },
+    {
+      "id": 550,
+      "text": "Losing is the same as dying, and I was born to win no matter the odds."
+    },
+    {
+      "id": 551,
+      "text": "Losing sleep for your goals is better than dreaming about them."
+    },
+    {
+      "id": 552,
+      "text": "Love is distraction, money is attraction."
+    },
+    {
+      "id": 553,
+      "text": "Love is giving someone the power to destroy you and trusting they won't use it."
+    },
+    {
+      "id": 554,
+      "text": "Love is like a rubber band, if both pull on it and one lets go, it hurts the one who wanted to keep it."
+    },
+    {
+      "id": 555,
+      "text": "Love isn't finding the right moment, so just take the moment and make it right."
+    },
+    {
+      "id": 556,
+      "text": "Love never fails; if it failed, it was never love."
+    },
+    {
+      "id": 557,
+      "text": "Loving someone means giving them power to destroy you."
+    },
+    {
+      "id": 558,
+      "text": "Make God and money your best friend, they will never betray you."
+    },
+    {
+      "id": 559,
+      "text": "Make sure your life is full of \"can't believe I did that\" instead of \"wish I did that\"."
+    },
+    {
+      "id": 560,
+      "text": "Make your mind and precision so sharp that it can cut an atom into two."
+    },
+    {
+      "id": 561,
+      "text": "Make your standards high before dreaming of something high."
+    },
+    {
+      "id": 562,
+      "text": "Man gets his first flower on his grave."
+    },
+    {
+      "id": 563,
+      "text": "Man proposes, but God disposes."
+    },
+    {
+      "id": 564,
+      "text": "Man with money bows to none."
+    },
+    {
+      "id": 565,
+      "text": "Maturity doesn't come with age, it hits with experience and the risk we take."
+    },
+    {
+      "id": 566,
+      "text": "Maturity is when you realize that the death bed is where you get the most attention."
+    },
+    {
+      "id": 567,
+      "text": "Maybe we weren't meant to stay forever. Maybe we were just meant to teach each other what forever feels like."
+    },
+    {
+      "id": 568,
+      "text": "Mercy is a luxury the defeated do not deserve."
+    },
+    {
+      "id": 569,
+      "text": "Mirror mirror on the wall, every scar tells a story of how I survived it all."
+    },
+    {
+      "id": 570,
+      "text": "Mirror mirror on the wall, I will set my goals and achieve them all."
+    },
+    {
+      "id": 571,
+      "text": "Mistakes are the best teachers in my life."
+    },
+    {
+      "id": 572,
+      "text": "Mom and dad are getting old, you have less time to make their life like a king and queen."
+    },
+    {
+      "id": 573,
+      "text": "Mom signed my birth certificate, while I signed her death certificate."
+    },
+    {
+      "id": 574,
+      "text": "Motivation and quotes will not work, your goals need discipline."
+    },
+    {
+      "id": 575,
+      "text": "Move and let go, otherwise you will be stuck in the same mistake."
+    },
+    {
+      "id": 576,
+      "text": "Move in silence and let success make the noise."
+    },
+    {
+      "id": 577,
+      "text": "Move with sheep but think like a fox."
+    },
+    {
+      "id": 578,
+      "text": "My ego is so expensive that I can afford to lose anyone."
+    },
+    {
+      "id": 579,
+      "text": "My enemies are many, my equals are none."
+    },
+    {
+      "id": 580,
+      "text": "My goal is so worthy, in failure I find glory."
+    },
+    {
+      "id": 581,
+      "text": "My heart is like my grave, it doesn't have room for two."
+    },
+    {
+      "id": 582,
+      "text": "My love is like glass. I'll only hurt you if I'm broken."
+    },
+    {
+      "id": 583,
+      "text": "My rage burns so hot it can melt an ice cap, but yet my silence is so cold it can freeze a room."
+    },
+    {
+      "id": 584,
+      "text": "My wins will feed everyone, but my losses only starve me."
+    },
+    {
+      "id": 585,
+      "text": "Never beg for a seat when you can build your own table."
+    },
+    {
+      "id": 586,
+      "text": "Never challenge a man who has crossed hell with a smile."
+    },
+    {
+      "id": 587,
+      "text": "Never chase a woman. When she wants to leave you, let her go."
+    },
+    {
+      "id": 588,
+      "text": "Never chase love and death, they will find you when the time comes."
+    },
+    {
+      "id": 589,
+      "text": "Never discuss the ocean with a frog, because it only knows the pond."
+    },
+    {
+      "id": 590,
+      "text": "Never fall down. If you fall down, get back stronger."
+    },
+    {
+      "id": 591,
+      "text": "Never fear what you see from real friends, fear what you hear from fake ones."
+    },
+    {
+      "id": 592,
+      "text": "Never fold, never back down."
+    },
+    {
+      "id": 593,
+      "text": "Never get close to people who mock your work, because when you succeed, they'll come begging."
+    },
+    {
+      "id": 594,
+      "text": "Never give up, until you die."
+    },
+    {
+      "id": 595,
+      "text": "Never go back to your ex, because reading the same book twice doesn't change the ending."
+    },
+    {
+      "id": 596,
+      "text": "Never let a fool kiss you, nor a kiss fool you."
+    },
+    {
+      "id": 597,
+      "text": "Never let them know your knowledge depth. Let the fool think that they know more."
+    },
+    {
+      "id": 598,
+      "text": "Never lose your kindness, even when the world forgets its own."
+    },
+    {
+      "id": 599,
+      "text": "Never mistake a calm sea for a weak one, the deepest waters hide the strongest storms."
+    },
+    {
+      "id": 600,
+      "text": "Never mistake my silence for weakness. I just learned that not every battle deserves my energy."
+    },
+    {
+      "id": 601,
+      "text": "Never negotiate your worth with someone committed to undervaluing it."
+    },
+    {
+      "id": 602,
+      "text": "Never play fair when your opponent is cheating."
+    },
+    {
+      "id": 603,
+      "text": "Never put off until tomorrow what could be done today."
+    },
+    {
+      "id": 604,
+      "text": "Never return to the place you once left behind."
+    },
+    {
+      "id": 605,
+      "text": "Never reveal the depth of your knowledge, let the fool assume they know."
+    },
+    {
+      "id": 606,
+      "text": "Never seek good moments with temporary people. Make yourself worthy of something permanent and real."
+    },
+    {
+      "id": 607,
+      "text": "Never trust anyone, because the devil was once an angel."
+    },
+    {
+      "id": 608,
+      "text": "Never trust anyone, even your shadow leaves you in the dark."
+    },
+    {
+      "id": 609,
+      "text": "Never wrestle with a pig, you both get dirty."
+    },
+    {
+      "id": 610,
+      "text": "No discipline, no motivation, only obsession."
+    },
+    {
+      "id": 611,
+      "text": "No flowers grow without rain and no men grow without pain."
+    },
+    {
+      "id": 612,
+      "text": "No matter how mighty the tree is, it can't withstand any storm without its roots."
+    },
+    {
+      "id": 613,
+      "text": "No one can control you if you control yourself."
+    },
+    {
+      "id": 614,
+      "text": "No one can use you if you are useless."
+    },
+    {
+      "id": 615,
+      "text": "No one enters the dark by choice, even villains were born innocent."
+    },
+    {
+      "id": 616,
+      "text": "No one is an atheist on a crashing plane."
+    },
+    {
+      "id": 617,
+      "text": "No pain, no gain. More pain, more gain."
+    },
+    {
+      "id": 618,
+      "text": "No woman should have to take off her clothes to feel seen, and no man should have to open his wallet to feel loved."
+    },
+    {
+      "id": 619,
+      "text": "Nobody is coming to save you, so you better be the person you keep waiting for."
+    },
+    {
+      "id": 620,
+      "text": "Nobody is ready to listen about you until you win, so win it."
+    },
+    {
+      "id": 621,
+      "text": "Not all stones are ugly outside; you have to crack them so you can see past your judgment."
+    },
+    {
+      "id": 622,
+      "text": "Not every closest person is a friend, some are enemies."
+    },
+    {
+      "id": 623,
+      "text": "Not everyone deserves forgiveness, let their apology rot in their throat."
+    },
+    {
+      "id": 624,
+      "text": "Not everything is earned with kindness; that's why angels carry swords."
+    },
+    {
+      "id": 625,
+      "text": "Not everything that is silent is peaceful, and not everything that is loud is powerful."
+    },
+    {
+      "id": 626,
+      "text": "Nothing can be gained without losing, even heaven demands death."
+    },
+    {
+      "id": 627,
+      "text": "Nothing changes if nothing changes."
+    },
+    {
+      "id": 628,
+      "text": "Nothing helps, I must help myself."
+    },
+    {
+      "id": 629,
+      "text": "Nothing is more dangerous than a man who started enjoying the pain."
+    },
+    {
+      "id": 630,
+      "text": "Nothing is truly broken, if the ability to hope still lingers."
+    },
+    {
+      "id": 631,
+      "text": "Nothing truly belongs to you, so don't waste your life on that nothing."
+    },
+    {
+      "id": 632,
+      "text": "Nothing will work until you work."
+    },
+    {
+      "id": 633,
+      "text": "Of all the ways to lose a person, death is the kindest."
+    },
+    {
+      "id": 634,
+      "text": "Once in a life, your decision will take you to your death, so take decisions wisely."
+    },
+    {
+      "id": 635,
+      "text": "Once the eagle stops flying, then a sparrow also comes to teach it."
+    },
+    {
+      "id": 636,
+      "text": "Once your father dies, you will realise you just lost the only man who ever wanted you to do better than him."
+    },
+    {
+      "id": 637,
+      "text": "One bad chapter doesn't mean your story is finished."
+    },
+    {
+      "id": 638,
+      "text": "One day, my silence will explain everything my words never could."
+    },
+    {
+      "id": 639,
+      "text": "One day, you'll be someone's memory, so make sure you're a beautiful one."
+    },
+    {
+      "id": 640,
+      "text": "One day, you'll become everything they said you couldn't be, and the funniest part? You won't even remember who doubted you."
+    },
+    {
+      "id": 641,
+      "text": "One day, you'll realise that the person who kept choosing you, even when you gave them every reason to stop, eventually learned how to live without being chosen."
+    },
+    {
+      "id": 642,
+      "text": "One day, you'll realize that the hardest battles you fought in silence were the very ones that made you someone nobody could break."
+    },
+    {
+      "id": 643,
+      "text": "One day, you'll understand that the greatest battle of your life was never against the world, but against the person you became just to survive it."
+    },
+    {
+      "id": 644,
+      "text": "Only dead fish go with the flow."
+    },
+    {
+      "id": 645,
+      "text": "Only the strongest will survive."
+    },
+    {
+      "id": 646,
+      "text": "Our birthdays are a countdown to the end of life."
+    },
+    {
+      "id": 647,
+      "text": "Pain does not always break you only, sometimes it reveals your real strength."
+    },
+    {
+      "id": 648,
+      "text": "People always prove why they don't deserve your time."
+    },
+    {
+      "id": 649,
+      "text": "People are asleep as long as they are alive; they are awakened when they die."
+    },
+    {
+      "id": 650,
+      "text": "People are hidden gold, but they are too lazy to find who they are."
+    },
+    {
+      "id": 651,
+      "text": "People are like mathematics, solutions are large but the value is always zero."
+    },
+    {
+      "id": 652,
+      "text": "People are not oxygen, you can live without them."
+    },
+    {
+      "id": 653,
+      "text": "People change time. Time changes people."
+    },
+    {
+      "id": 654,
+      "text": "People don't know how kind you are, they treat you according to their mood and need."
+    },
+    {
+      "id": 655,
+      "text": "People have beautiful things to say about you, but you must die first."
+    },
+    {
+      "id": 656,
+      "text": "People like me don't have people, we are the people that people have."
+    },
+    {
+      "id": 657,
+      "text": "People love to hate but hate to love."
+    },
+    {
+      "id": 658,
+      "text": "People made filters because mirrors tell too much truth."
+    },
+    {
+      "id": 659,
+      "text": "People notice your silence, but never the battles that taught you to be quiet!"
+    },
+    {
+      "id": 660,
+      "text": "People praise the chef, not the chicken."
+    },
+    {
+      "id": 661,
+      "text": "People used to go to war at 16, but now they can't even control their lust."
+    },
+    {
+      "id": 662,
+      "text": "People who chase death live, and the people who chase life die."
+    },
+    {
+      "id": 663,
+      "text": "People who you trust the most are likely the ones to betray you first."
+    },
+    {
+      "id": 664,
+      "text": "People will choose immortality over peace, years later they'll try finding death themselves."
+    },
+    {
+      "id": 665,
+      "text": "Perhaps the cruelest truth of existence is that you can spend your entire life searching for meaning, only to discover that time was the only thing you were ever running out of."
+    },
+    {
+      "id": 666,
+      "text": "Perhaps the greatest illusion of humanity is believing that wearing a mask for too long eventually makes it your real face."
+    },
+    {
+      "id": 667,
+      "text": "Perhaps the greatest tragedy isn't losing one's way, but forgetting why the journey began."
+    },
+    {
+      "id": 668,
+      "text": "Practice like you have never won, and perform like you have never lost."
+    },
+    {
+      "id": 669,
+      "text": "Practice so hard every day that the goal you're practicing for feels like a cheat day."
+    },
+    {
+      "id": 670,
+      "text": "Pray like it depends only on God, and work like it depends only on you."
+    },
+    {
+      "id": 671,
+      "text": "Quotes don't work until you do."
+    },
+    {
+      "id": 672,
+      "text": "Reaching the peak, you will realise that the mountain wasn't the obstacle, it was you."
+    },
+    {
+      "id": 673,
+      "text": "Rejection is motivation."
+    },
+    {
+      "id": 674,
+      "text": "Religion that spreads the words of God will destroy humans before the devil tries."
+    },
+    {
+      "id": 675,
+      "text": "Remember my silence, because one day you'll wish you had listened when I still cared."
+    },
+    {
+      "id": 676,
+      "text": "Remember, mortal, just because it feels great, that doesn't mean it'll always bring you greatness."
+    },
+    {
+      "id": 677,
+      "text": "Respect boys and girls not by their status, but by their loyalty and kindness."
+    },
+    {
+      "id": 678,
+      "text": "Run the day, or else the day will ruin you."
+    },
+    {
+      "id": 679,
+      "text": "Running for love, what a joke. Just run for money and fame, love will catch you."
+    },
+    {
+      "id": 680,
+      "text": "Sacrifice your pleasure for your future, or your future will be the sacrifice for your pleasure."
+    },
+    {
+      "id": 681,
+      "text": "Shame on me if I die average."
+    },
+    {
+      "id": 682,
+      "text": "She's God's favourite; even the whole sky cried with her."
+    },
+    {
+      "id": 683,
+      "text": "Ships don't sink because of the water around them; they sink because of the water that gets in them."
+    },
+    {
+      "id": 684,
+      "text": "Silence is the loudest answer when nobody deserves an explanation."
+    },
+    {
+      "id": 685,
+      "text": "Silence speaks where explanations fail."
+    },
+    {
+      "id": 686,
+      "text": "Slow progress is better than no progress."
+    },
+    {
+      "id": 687,
+      "text": "Social media is a place that can make an average woman feel special and a special man feel average."
+    },
+    {
+      "id": 688,
+      "text": "Society pushes you back, your will pushes them back."
+    },
+    {
+      "id": 689,
+      "text": "Some betrayals don't destroy a man, they introduce him to a version of himself that even his enemies never imagined."
+    },
+    {
+      "id": 690,
+      "text": "Some chapters don't end with closure; they end with a version of you that no longer exists."
+    },
+    {
+      "id": 691,
+      "text": "Some people butter you up, but they also have a knife in their hand."
+    },
+    {
+      "id": 692,
+      "text": "Some people change; some simply reveal who they always were."
+    },
+    {
+      "id": 693,
+      "text": "Some promises are meant to be broken."
+    },
+    {
+      "id": 694,
+      "text": "Someday someone will break you so badly that you'll become unbreakable."
+    },
+    {
+      "id": 695,
+      "text": "Sometimes death is the only answer to things."
+    },
+    {
+      "id": 696,
+      "text": "Sometimes it's better to leave the chapter unfinished, rather than forcing a happy ending."
+    },
+    {
+      "id": 697,
+      "text": "Sometimes the deepest scars are the ones no one can see, and the loudest battles are fought in the silence within."
+    },
+    {
+      "id": 698,
+      "text": "Sometimes the person you are willing to take the bullet for is holding the gun. Trust should have its limits."
+    },
+    {
+      "id": 699,
+      "text": "Sometimes winter is accused of killing flowers that have stopped blooming."
+    },
+    {
+      "id": 700,
+      "text": "Sometimes you have to act a fool to not get fooled."
+    },
+    {
+      "id": 701,
+      "text": "Sometimes you have to dive deeper to find the biggest fish."
+    },
+    {
+      "id": 702,
+      "text": "Sometimes you have to kill yourself to be born again."
+    },
+    {
+      "id": 703,
+      "text": "Sometimes, the person who knows how deeply you can love is the same person who teaches you how silently you can suffer."
+    },
+    {
+      "id": 704,
+      "text": "Stay small enough long enough, you'll be big enough soon enough."
+    },
+    {
+      "id": 705,
+      "text": "Staying longer doesn't make it the right train."
+    },
+    {
+      "id": 706,
+      "text": "Stop being afraid of getting judged by lames."
+    },
+    {
+      "id": 707,
+      "text": "Stop burning your soul to keep others warm."
+    },
+    {
+      "id": 708,
+      "text": "Stop sacrificing your interests to impress others. If you fall in trouble, others will just give advice but will not hold your hand and help you."
+    },
+    {
+      "id": 709,
+      "text": "Strength means nothing to a sleeping tiger; even the weak can slay a beast at rest."
+    },
+    {
+      "id": 710,
+      "text": "Sunsets are proof that even endings can be beautiful."
+    },
+    {
+      "id": 711,
+      "text": "Talent and hard work are the two parts of the coin of success."
+    },
+    {
+      "id": 712,
+      "text": "Tell me every terrible thing you ever did, and let me love you anyway."
+    },
+    {
+      "id": 713,
+      "text": "Tell me, where should I go? To the left, where nothing is right, or to the right, where nothing is left?"
+    },
+    {
+      "id": 714,
+      "text": "The axe forgets, but the tree remembers."
+    },
+    {
+      "id": 715,
+      "text": "The best view comes after the hardest climb."
+    },
+    {
+      "id": 716,
+      "text": "The biggest coward is a man who awakens a woman's love with no intention of loving her."
+    },
+    {
+      "id": 717,
+      "text": "The biggest form of slavery is the hunger of being understood by others."
+    },
+    {
+      "id": 718,
+      "text": "The biggest truth in the world is that life is meaningless. It is so bitter that people bond themselves with religion, family, responsibilities and other things to make it look meaningful."
+    },
+    {
+      "id": 719,
+      "text": "The compass was created before the clock. It shows that it doesn't matter how long it takes to get there, but whether you are even going in the right direction."
+    },
+    {
+      "id": 720,
+      "text": "The coward dies a thousand times, the brave dies but once."
+    },
+    {
+      "id": 721,
+      "text": "The cries of a goat's family are insignificant to the ears of a lion."
+    },
+    {
+      "id": 722,
+      "text": "The deeper you fall, the higher you fly."
+    },
+    {
+      "id": 723,
+      "text": "The deeper you think, the less you have to say."
+    },
+    {
+      "id": 724,
+      "text": "The desert gave me nothing. A cup of water broke me."
+    },
+    {
+      "id": 725,
+      "text": "The desire to be loved is the last illusion. Give it up and you will be free."
+    },
+    {
+      "id": 726,
+      "text": "The devil doesn't come dressed in a red carpet and horns. He comes as everything you wish for."
+    },
+    {
+      "id": 727,
+      "text": "The devil knows my sins, God knows my reason."
+    },
+    {
+      "id": 728,
+      "text": "The devil was never the problem. Humans just needed someone to blame for their own sins."
+    },
+    {
+      "id": 729,
+      "text": "The devil wouldn't be attacking you so hard if there wasn't something valuable in you. Thieves don't break into empty houses."
+    },
+    {
+      "id": 730,
+      "text": "The first person you hate is your mother, but the first person you love the most is also your mother."
+    },
+    {
+      "id": 731,
+      "text": "The game ends only when the king falls, not when the queen gets captured."
+    },
+    {
+      "id": 732,
+      "text": "The game is pointless if you know within yourself that you're not aiming to win."
+    },
+    {
+      "id": 733,
+      "text": "The graveyard is full of men who thought they had time."
+    },
+    {
+      "id": 734,
+      "text": "The hardest battle is in your mind, win there and you can win anywhere."
+    },
+    {
+      "id": 735,
+      "text": "The hardest battles create the strongest minds."
+    },
+    {
+      "id": 736,
+      "text": "The hardest choices require the strongest wills."
+    },
+    {
+      "id": 737,
+      "text": "The hardest person you'll ever have to defeat is the version of yourself that keeps choosing comfort over greatness."
+    },
+    {
+      "id": 738,
+      "text": "The hardest thing is not doing what you want, it's knowing what you want."
+    },
+    {
+      "id": 739,
+      "text": "The heart has no bones, yet it breaks the most."
+    },
+    {
+      "id": 740,
+      "text": "The heaviest kind of loneliness is not having no one to call; it is sitting beside the people you bled for and realizing they wouldn't even notice if you stopped breathing."
+    },
+    {
+      "id": 741,
+      "text": "The hell I went through had no demons and no fire, it had people I loved."
+    },
+    {
+      "id": 742,
+      "text": "The longer you practise, the less you fear."
+    },
+    {
+      "id": 743,
+      "text": "The magic you're looking for is in the work you're avoiding."
+    },
+    {
+      "id": 744,
+      "text": "The moment you stop seeking validation, you become difficult to manipulate."
+    },
+    {
+      "id": 745,
+      "text": "The moon doesn't compete with the sun, they shine when it's their time. Trust the process."
+    },
+    {
+      "id": 746,
+      "text": "The more perfect it is, the more damage it does."
+    },
+    {
+      "id": 747,
+      "text": "The more you care for them, the more you suffer."
+    },
+    {
+      "id": 748,
+      "text": "The more you live, the more you learn that death is better than living."
+    },
+    {
+      "id": 749,
+      "text": "The more you love, the more you suffer."
+    },
+    {
+      "id": 750,
+      "text": "The more you sleep, the more you want to sleep."
+    },
+    {
+      "id": 751,
+      "text": "The more you sweat in training, the less you bleed in war."
+    },
+    {
+      "id": 752,
+      "text": "The more you understand this world, the more you destroy yourself. That's why fools are happy, while intelligent people live in loneliness."
+    },
+    {
+      "id": 753,
+      "text": "The most beautiful flowers always have the sharpest thorns."
+    },
+    {
+      "id": 754,
+      "text": "The most dangerous person in the room is not the one who has nothing to lose, but the one who has everything to lose and still refuses to surrender."
+    },
+    {
+      "id": 755,
+      "text": "The most dangerous prison has no walls. It convinces you you're free."
+    },
+    {
+      "id": 756,
+      "text": "The most dangerous version of a person is the one who still has a heart, but no longer needs anyone to understand it."
+    },
+    {
+      "id": 757,
+      "text": "The most painful thing is when the person who gave you the best memories becomes one of them."
+    },
+    {
+      "id": 758,
+      "text": "The ocean doesn't explain its depth to people who only know puddles."
+    },
+    {
+      "id": 759,
+      "text": "The one who fights even after losing is far more powerful than one who has never tasted loss."
+    },
+    {
+      "id": 760,
+      "text": "The only limit is you."
+    },
+    {
+      "id": 761,
+      "text": "The only thing humans are equal in is death."
+    },
+    {
+      "id": 762,
+      "text": "The pain of discipline is that every day looks the same, but that of indiscipline is that every year does."
+    },
+    {
+      "id": 763,
+      "text": "The pain of regret is more painful than the pain of discipline."
+    },
+    {
+      "id": 764,
+      "text": "The path to hell feels like heaven, while the path to heaven feels like hell."
+    },
+    {
+      "id": 765,
+      "text": "The pawn doesn't bow to the king, it carries him. Take the pawns away, and the king is just a helpless target waiting to die."
+    },
+    {
+      "id": 766,
+      "text": "The people we care about most are the ones who tear us apart the most."
+    },
+    {
+      "id": 767,
+      "text": "The prettiest smile hides the biggest secrets. The prettiest eyes have cried the most tears, and the kindest hearts have felt the most pain."
+    },
+    {
+      "id": 768,
+      "text": "The price of greatness is responsibility."
+    },
+    {
+      "id": 769,
+      "text": "The purest water can be the most dangerous if you are drowning in it."
+    },
+    {
+      "id": 770,
+      "text": "The rivers and mountains still stand tall, yet my heart is filled with a vast emptiness."
+    },
+    {
+      "id": 771,
+      "text": "The rules of the game are decided after the game is over."
+    },
+    {
+      "id": 772,
+      "text": "The saddest part is that you can betray me a hundred times, and my heart will still look for the boy I fell in love with, even though he no longer exists in the person you've become."
+    },
+    {
+      "id": 773,
+      "text": "The saddest part of growing up is realizing that not everyone has the same heart as you."
+    },
+    {
+      "id": 774,
+      "text": "The same boiling water which softens the potato hardens the egg, it's not the circumstances, it's what you are made of."
+    },
+    {
+      "id": 775,
+      "text": "The secret of happiness is not found in seeking more but developing the capacity to enjoy less."
+    },
+    {
+      "id": 776,
+      "text": "The shield only protects you if the enemy stands on the other side."
+    },
+    {
+      "id": 777,
+      "text": "The sky is not the limit when there are footprints on the moon."
+    },
+    {
+      "id": 778,
+      "text": "The softest tongue can break the strongest heart."
+    },
+    {
+      "id": 779,
+      "text": "The spirit that rose Jesus Christ lives in you."
+    },
+    {
+      "id": 780,
+      "text": "The story depends on the writer, not the readers around them."
+    },
+    {
+      "id": 781,
+      "text": "The stupid are always happy, a philosopher is always depressed, but a true philosopher is always happy."
+    },
+    {
+      "id": 782,
+      "text": "The sun doesn't apologise for shining, neither will I."
+    },
+    {
+      "id": 783,
+      "text": "The sword is made by melting and beating it."
+    },
+    {
+      "id": 784,
+      "text": "The tongue has no bone, but it has enough strength to break a heart."
+    },
+    {
+      "id": 785,
+      "text": "The weakest in the present is the strongest in future."
+    },
+    {
+      "id": 786,
+      "text": "The weight of discipline is heavy but the hate I have for being average is heavier."
+    },
+    {
+      "id": 787,
+      "text": "The world doesn't care about you until you dominate it."
+    },
+    {
+      "id": 788,
+      "text": "The world ends when you do."
+    },
+    {
+      "id": 789,
+      "text": "The world is full of advice, some of it wise, some are just noise."
+    },
+    {
+      "id": 790,
+      "text": "The world never said your happiness was given. It has always told you to take it."
+    },
+    {
+      "id": 791,
+      "text": "The world teaches you how to survive, but rarely teaches you how to live without carrying yesterday's pain."
+    },
+    {
+      "id": 792,
+      "text": "The worst kind of guilt isn't for the bridges you burned; it's for the doors you stood in front of and never had the courage to knock on."
+    },
+    {
+      "id": 793,
+      "text": "The worst loneliness is not being comfortable with yourself."
+    },
+    {
+      "id": 794,
+      "text": "The worst thing about betrayal is that it never comes from an enemy."
+    },
+    {
+      "id": 795,
+      "text": "There are decades where nothing happens, and there are weeks where decades happen."
+    },
+    {
+      "id": 796,
+      "text": "There are graveyards full of people who thought they had more time."
+    },
+    {
+      "id": 797,
+      "text": "There are two ways to be fooled: one is to believe something that cannot be true and the other is to refuse to believe what is."
+    },
+    {
+      "id": 798,
+      "text": "There is no glory in practice, but without practice there is no glory. Push your limits, because your future self is watching."
+    },
+    {
+      "id": 799,
+      "text": "There is no grief heavier than watching the life you were meant to live play out in someone else's hands simply because you hesitated."
+    },
+    {
+      "id": 800,
+      "text": "There is no proof you tried unless you win."
+    },
+    {
+      "id": 801,
+      "text": "There's no heaven behind the world, but you have all ways to create one on Earth."
+    },
+    {
+      "id": 802,
+      "text": "There's no reward for dying with the prettiest body."
+    },
+    {
+      "id": 803,
+      "text": "They call you a monster for the person you have become but they never thought about it when they tried to break him."
+    },
+    {
+      "id": 804,
+      "text": "They change the behaviour and I change the personality."
+    },
+    {
+      "id": 805,
+      "text": "They chopped off my neck from my body, but failed to take away the crown from my head."
+    },
+    {
+      "id": 806,
+      "text": "They could consume every drop of your blood and feast upon every fragment of your flesh, yet still declare themselves unsatisfied, forever ravenous for more."
+    },
+    {
+      "id": 807,
+      "text": "They desire heaven, but are afraid to cross the hellish path that leads there."
+    },
+    {
+      "id": 808,
+      "text": "They drank the ocean water and called it salty but the ocean never cared, that's how we came to know it."
+    },
+    {
+      "id": 809,
+      "text": "They found nothing wrong with the rose, so they blamed it for having thorns."
+    },
+    {
+      "id": 810,
+      "text": "They laugh at me because I am different, I laugh at them because they are all the same."
+    },
+    {
+      "id": 811,
+      "text": "They said impossible, I said watch me."
+    },
+    {
+      "id": 812,
+      "text": "They taught me how to smile in pain, and now it's my daily habit."
+    },
+    {
+      "id": 813,
+      "text": "They tried to bury me, but they didn't know I was a seed."
+    },
+    {
+      "id": 814,
+      "text": "Thinking is difficult, that's why most people judge."
+    },
+    {
+      "id": 815,
+      "text": "Those that are not spoon fed love, tend to lick it off of knives."
+    },
+    {
+      "id": 816,
+      "text": "Those who think too much about others end up worse."
+    },
+    {
+      "id": 817,
+      "text": "Throw your trash early, otherwise it will spread waste."
+    },
+    {
+      "id": 818,
+      "text": "Tigers don't hunt to impress sheep."
+    },
+    {
+      "id": 819,
+      "text": "Time doesn't heal you, it just teaches you how to live with pain."
+    },
+    {
+      "id": 820,
+      "text": "Times may seem tough, but once you overcome the mountains you will see true happiness."
+    },
+    {
+      "id": 821,
+      "text": "To be a star, you must burn."
+    },
+    {
+      "id": 822,
+      "text": "To be exceptional, you have to be the exception."
+    },
+    {
+      "id": 823,
+      "text": "To become who you want to be, you must sacrifice who you are."
+    },
+    {
+      "id": 824,
+      "text": "To defeat an evil, one has to be a greater evil."
+    },
+    {
+      "id": 825,
+      "text": "To have something you never had, you just do something you never did."
+    },
+    {
+      "id": 826,
+      "text": "To live, you have to die first."
+    },
+    {
+      "id": 827,
+      "text": "To reach heaven, you need to go through hell."
+    },
+    {
+      "id": 828,
+      "text": "To see a change, we ought to make a change."
+    },
+    {
+      "id": 829,
+      "text": "To understand the problem you'll need to first understand the situation."
+    },
+    {
+      "id": 830,
+      "text": "Today is difficult, tomorrow is much more difficult but the day after tomorrow is beautiful, most people die tomorrow evening."
+    },
+    {
+      "id": 831,
+      "text": "Today is the tomorrow you talked about yesterday."
+    },
+    {
+      "id": 832,
+      "text": "Train hard, win easy in battle."
+    },
+    {
+      "id": 833,
+      "text": "Train so rigorously that performance feels like rest."
+    },
+    {
+      "id": 834,
+      "text": "Train until the war becomes a day off from training."
+    },
+    {
+      "id": 835,
+      "text": "True freedom only comes from being yourself."
+    },
+    {
+      "id": 836,
+      "text": "Trust is like glass, easy to break, hard to make."
+    },
+    {
+      "id": 837,
+      "text": "Trust is like glass, when broken it can be glued but will never be the same."
+    },
+    {
+      "id": 838,
+      "text": "Trust is strong enough to connect but fragile enough to break with one mistake in seconds."
+    },
+    {
+      "id": 839,
+      "text": "Two intelligent people cannot fall in love because true love needs one idiot."
+    },
+    {
+      "id": 840,
+      "text": "Tyger Tyger, burning bright in the forest of the night, what immortal hand or eye could frame thy fearful symmetry?"
+    },
+    {
+      "id": 841,
+      "text": "Until I breathe, I conquer."
+    },
+    {
+      "id": 842,
+      "text": "Villains are never born, they are made."
+    },
+    {
+      "id": 843,
+      "text": "Wasting time is worse than death."
+    },
+    {
+      "id": 844,
+      "text": "Watch like an eagle and take action like a lion."
+    },
+    {
+      "id": 845,
+      "text": "We all die eventually, I intend to deserve it."
+    },
+    {
+      "id": 846,
+      "text": "We destroy what we love just to see if it stays."
+    },
+    {
+      "id": 847,
+      "text": "We spend years negotiating with comfort only to realize the hardest truth: the quietest deaths belong to the versions of us that begged for an audience."
+    },
+    {
+      "id": 848,
+      "text": "We suffer more in imagination than in reality."
+    },
+    {
+      "id": 849,
+      "text": "We were born innocent but polluted by advice."
+    },
+    {
+      "id": 850,
+      "text": "Weakness is an option. You can erase it, or turn it into one of your greatest strengths."
+    },
+    {
+      "id": 851,
+      "text": "Well done is better than well said."
+    },
+    {
+      "id": 852,
+      "text": "What are you afraid of losing, when nothing in the world actually belongs to you."
+    },
+    {
+      "id": 853,
+      "text": "What do you do when others want you to leave? You stay, 'cause you're your own queen, not the maid."
+    },
+    {
+      "id": 854,
+      "text": "What's the point of being the strongest when no one wants you."
+    },
+    {
+      "id": 855,
+      "text": "When a blind man starts seeing, the first thing he throws away is his stick, that helped him his whole life."
+    },
+    {
+      "id": 856,
+      "text": "When a devil sees you winning, he will send a girl in your life."
+    },
+    {
+      "id": 857,
+      "text": "When a man comes to fight who has lost everything, he is more dangerous than one who has never lost a single fight."
+    },
+    {
+      "id": 858,
+      "text": "When a tree falls, everyone hears it, but when a tree grows, no one hears it."
+    },
+    {
+      "id": 859,
+      "text": "When an axe enters the forest, the tree says the handle is one of us."
+    },
+    {
+      "id": 860,
+      "text": "When it's your time to be the hammer, hit hard, because when you were the nail, no one had mercy on you."
+    },
+    {
+      "id": 861,
+      "text": "When money speaks, even the truth becomes a lie."
+    },
+    {
+      "id": 862,
+      "text": "When there's only you in front of you, then everyone is behind you."
+    },
+    {
+      "id": 863,
+      "text": "When trust is broken, sorry means nothing."
+    },
+    {
+      "id": 864,
+      "text": "When war came, Spartans welcomed it because they prepared more than the challenge."
+    },
+    {
+      "id": 865,
+      "text": "When you carry your own water, you will learn the value of every drop."
+    },
+    {
+      "id": 866,
+      "text": "When you find yourself in the dark, you are not buried, you are planted."
+    },
+    {
+      "id": 867,
+      "text": "When you get stabbed in the back, it's not painful until you look back to realise who it was."
+    },
+    {
+      "id": 868,
+      "text": "When you have everything, you don't understand, when you understand, you don't have it."
+    },
+    {
+      "id": 869,
+      "text": "When you trust someone blindly and they betray you, they prove you blind."
+    },
+    {
+      "id": 870,
+      "text": "When you're in hell, keep going, why stop in hell?"
+    },
+    {
+      "id": 871,
+      "text": "When your phone doesn't ring when you're struggling, don't answer it when you're winning."
+    },
+    {
+      "id": 872,
+      "text": "Which is better, to be born good, or to overcome your evil nature through great effort?"
+    },
+    {
+      "id": 873,
+      "text": "While driving fast, do not check the back mirrors."
+    },
+    {
+      "id": 874,
+      "text": "While the mortal world doubts and questions, I know exactly what I am."
+    },
+    {
+      "id": 875,
+      "text": "Who needs to be the king when you can become the queen, the most powerful piece on the board?"
+    },
+    {
+      "id": 876,
+      "text": "Why keep going when everyone expects you to fail, because you know you have it in you, but don't show that work to others who aren't ready for it."
+    },
+    {
+      "id": 877,
+      "text": "Why stress about a life that can end on a random day?"
+    },
+    {
+      "id": 878,
+      "text": "Win or die trying."
+    },
+    {
+      "id": 879,
+      "text": "Winners never quit, quitters never win. Take the risk and make the best out of it."
+    },
+    {
+      "id": 880,
+      "text": "Winning without losing is impossible. Even heaven demands death."
+    },
+    {
+      "id": 881,
+      "text": "Wisdom is knowing that a tomato is a fruit and knowledge is knowing not to put it in a fruit salad."
+    },
+    {
+      "id": 882,
+      "text": "Wish for the best, prepare for the worst, expect the most unexpected."
+    },
+    {
+      "id": 883,
+      "text": "Work like it all depends on you, pray like it all depends on God."
+    },
+    {
+      "id": 884,
+      "text": "Work so hard that your idol becomes your competitor."
+    },
+    {
+      "id": 885,
+      "text": "Work so quietly that success makes the noise."
+    },
+    {
+      "id": 886,
+      "text": "Work till pain becomes victory."
+    },
+    {
+      "id": 887,
+      "text": "Years, tears and fears will teach you best."
+    },
+    {
+      "id": 888,
+      "text": "Yesterday is history, tomorrow is the future, but today is a gift. That's why it's known as the present."
+    },
+    {
+      "id": 889,
+      "text": "You are not living to impress the world; you are living to experience it."
+    },
+    {
+      "id": 890,
+      "text": "You are not trapped by your circumstances. You are trapped by what you refuse to let go of."
+    },
+    {
+      "id": 891,
+      "text": "You are the last hope of your bloodline."
+    },
+    {
+      "id": 892,
+      "text": "You can aim forever, but the arrow only flies when you let go."
+    },
+    {
+      "id": 893,
+      "text": "You can be Napoleon, someone who conquered almost everything, yet still end up being the person she hates."
+    },
+    {
+      "id": 894,
+      "text": "You can be the best shade of blue, but you will never be enough for someone whose favourite colour is pink."
+    },
+    {
+      "id": 895,
+      "text": "You can be the ripest apple on the tree, but you'll never be enough for someone who only likes peaches. You have to be patient and wait for the right person to pick you."
+    },
+    {
+      "id": 896,
+      "text": "You can conquer everything and anything once you gain control over your mind."
+    },
+    {
+      "id": 897,
+      "text": "You can destroy someone but can't destroy his thoughts."
+    },
+    {
+      "id": 898,
+      "text": "You can either be the hero of the world or the biggest villain. The choice is yours."
+    },
+    {
+      "id": 899,
+      "text": "You can find a thousand people to give advice, but you will find very few to offer help."
+    },
+    {
+      "id": 900,
+      "text": "You can know a thousand people, understand a hundred, trust ten, and still spend your entire life trying to understand yourself."
+    },
+    {
+      "id": 901,
+      "text": "You can silence 1000 scholars with one fact but you can't silence one fool with 1000 facts."
+    },
+    {
+      "id": 902,
+      "text": "You can throw a rock in the ocean, but you'll never know how deep the rock sunk."
+    },
+    {
+      "id": 903,
+      "text": "You can't be a sea until you become a pond."
+    },
+    {
+      "id": 904,
+      "text": "You can't be nice to everyone. Even the angels of God carry swords."
+    },
+    {
+      "id": 905,
+      "text": "You can't depend on your eyes when your imagination is out of focus."
+    },
+    {
+      "id": 906,
+      "text": "You can't do everything, but you can do anything."
+    },
+    {
+      "id": 907,
+      "text": "You can't lose a thing that you never had."
+    },
+    {
+      "id": 908,
+      "text": "You can't reach the top with people who are happy to see you at the bottom."
+    },
+    {
+      "id": 909,
+      "text": "You can't reason with a tiger when your head is in its mouth."
+    },
+    {
+      "id": 910,
+      "text": "You cannot know how the dice will fall, to play well what has fallen, that is your job."
+    },
+    {
+      "id": 911,
+      "text": "You didn't drown because the water was too deep, you drowned because you held your breath until your lungs got tired of keeping you alive."
+    },
+    {
+      "id": 912,
+      "text": "You don't get what you want, you get what you deserve, so become the kind of person who deserves it."
+    },
+    {
+      "id": 913,
+      "text": "You don't heal by ignoring the wound; you heal by surviving what tried to break you."
+    },
+    {
+      "id": 914,
+      "text": "You don't need more time. You need fewer excuses."
+    },
+    {
+      "id": 915,
+      "text": "You don't need motivation to achieve goals, you just have to realise that your parents are getting old."
+    },
+    {
+      "id": 916,
+      "text": "You don't need to become the person they want you to be, but you need to become the person you want to be."
+    },
+    {
+      "id": 917,
+      "text": "You either die a hero or you live long enough to see yourself transforming into a villain."
+    },
+    {
+      "id": 918,
+      "text": "You find your rhythm when you realise even the steps backwards were a part of the dance."
+    },
+    {
+      "id": 919,
+      "text": "You gave me a forever within the numbered days."
+    },
+    {
+      "id": 920,
+      "text": "You give some people a taste of trust but they give you a taste of death."
+    },
+    {
+      "id": 921,
+      "text": "You have won countless battles, but I will win the war."
+    },
+    {
+      "id": 922,
+      "text": "You may abandon your own body but you must preserve your honour."
+    },
+    {
+      "id": 923,
+      "text": "You may have destroyed the body, but you will never destroy who I am."
+    },
+    {
+      "id": 924,
+      "text": "You may not have a shoulder to cry on, but you have a floor to kneel and pray on."
+    },
+    {
+      "id": 925,
+      "text": "You never know how strong you are until being strong is the only option you have."
+    },
+    {
+      "id": 926,
+      "text": "You only lose when you give up."
+    },
+    {
+      "id": 927,
+      "text": "You only start to enjoy life when you no longer fear death."
+    },
+    {
+      "id": 928,
+      "text": "You poked so many needles in my chest that it stopped bleeding."
+    },
+    {
+      "id": 929,
+      "text": "You say you love rain, but you cover yourself with umbrellas."
+    },
+    {
+      "id": 930,
+      "text": "You think everything is free? Remember, even staying at home you have to pay mental health."
+    },
+    {
+      "id": 931,
+      "text": "You waited for the hand to rest gently on head, but they reached the throat instead."
+    },
+    {
+      "id": 932,
+      "text": "You were born bleeding, then why do you fear small cuts?"
+    },
+    {
+      "id": 933,
+      "text": "You were born to rise."
+    },
+    {
+      "id": 934,
+      "text": "You will never feel ready, because ready is not a feeling, it is a decision."
+    },
+    {
+      "id": 935,
+      "text": "You will never miss the water until the well runs dry."
+    },
+    {
+      "id": 936,
+      "text": "You will not become the strongest until you follow the strongest."
+    },
+    {
+      "id": 937,
+      "text": "You're in danger of living your life so comfortable and soft that you'll die without ever realising your true potential."
+    },
+    {
+      "id": 938,
+      "text": "Your biggest enemy is your brain; once you decide to defeat it, you can achieve anything."
+    },
+    {
+      "id": 939,
+      "text": "Your biggest fan is a stranger, your biggest hater is who you know."
+    },
+    {
+      "id": 940,
+      "text": "Your biggest mountain is never in front of you, it's inside your mind."
+    },
+    {
+      "id": 941,
+      "text": "Your love makes me strong, your hate makes me unstoppable."
+    },
+    {
+      "id": 942,
+      "text": "Your maximum is someone's minimum."
+    },
+    {
+      "id": 943,
+      "text": "Your mom created your heart in nine months, and you are breaking your heart for a girl."
+    },
+    {
+      "id": 944,
+      "text": "Your pinky finger is the weakest, yet you still use it for the strongest promises."
     }
   ]
 }
